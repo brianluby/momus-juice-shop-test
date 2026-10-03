@@ -15,10 +15,13 @@ jobs:
   review:
     # Fork pull requests get no secrets: skip them instead of starting a runner.
     if: github.event.pull_request.head.repo.full_name == github.repository
-    uses: brianluby/momus-review/.github/workflows/review.yml@v0.1.3
+    uses: brianluby/momus-review/.github/workflows/review.yml@bb64d2f3b09c32cce75ced029fd1065f0e34ef61
     secrets:
       TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
     with:
+      version: v0.9.0
+      verify-attestations: required
+      fail-on-blocking: false
       # The same vendored-asset excludes as the README benchmark.
       exclude: |
         frontend/src/assets/**
