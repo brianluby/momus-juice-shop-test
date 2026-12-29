@@ -27,3 +27,8 @@ jobs:
         frontend/src/assets/**
         data/static/codefixes/**
         data/static/contractABIs.ts
+
+# re-pin to v0.9.1: trigger a fresh review run
+
+# v0.9.1 e2e: review the full Juice Shop import against main
+# e2e: full Juice Shop import reviewed against the empty baseline
